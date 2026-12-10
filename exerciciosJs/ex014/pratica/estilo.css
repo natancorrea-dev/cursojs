@@ -1,0 +1,45 @@
+@charset "UTF-8";
+
+body{
+    background-color: rgb(30, 112, 112);
+    font: italic bold .8em/1.2 arial, sans-serif;
+}
+
+h1{
+    color: antiquewhite;
+    
+}
+.botao{
+    background-color: black;
+    color: aliceblue;
+}
+
+/* Exemplo de  pseudo-classe */
+.botao:hover{
+    color: aquamarine;
+}
+
+/* Exemplo de pseudo-elemento */
+select::first-letter{
+    color: brown;
+    font-size: 1em;
+}
+
+section{
+    border-radius: 10px;
+    margin: auto;
+    padding:15px;
+    box-shadow: 3px 3px 10px black;
+    background: rgb(155, 155, 201);
+}
+
+footer{
+    font-size: 2em;
+    padding: 10px;
+    text-align: center;
+    font-style: italic;
+    color: whitesmoke;
+}
+
+
+
