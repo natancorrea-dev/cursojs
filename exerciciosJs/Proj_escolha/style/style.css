@@ -1,0 +1,12 @@
+@charset "UTF-8";
+
+/*
+O Checkmark funciona como um marcador para a seleção feita
+*/
+/* .op::checkmark{
+
+} */
+
+a:hover{
+    color: brown;
+}
